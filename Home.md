@@ -1,9 +1,9 @@
 Welcome to the Platypus wiki!
 
 ***
-##  plan
-## document
-## design
+## Plan
+## Document
+## Design
 
 ## Member
 
