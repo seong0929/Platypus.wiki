@@ -1,10 +1,10 @@
 Welcome to the Platypus wiki!
 
 ***
-# plan
+##  plan
 ## document
 ## design
 
-# Member
+## Member
 
-# Reference
+## Reference
