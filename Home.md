@@ -1,6 +1,9 @@
 Welcome to the Platypus wiki!
 
 ***
+## Dev Diary
+- [Dev Diary #1]
+
 ## Document
 - [Character-Specific-Abilities](https://github.com/seong0929/Platypus/wiki/Character-Specific-Abilities)
 
@@ -10,6 +13,7 @@ Welcome to the Platypus wiki!
 ## Member
 - [오성혁](https://github.com/seong0929/Platypus/wiki/seong0929-session)
 - [김다은](https://github.com/seong0929/Platypus/wiki/KimDa99-session)
+
 ## Reference
-- [Unity]
+- [Unity](https://github.com/seong0929/Platypus/wiki/Unity-Reference)
 - [Git]
