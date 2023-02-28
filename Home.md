@@ -8,7 +8,7 @@ Welcome to the Platypus wiki!
 - [Character Asset](https://github.com/seong0929/Platypus/wiki/Character-Asset)
 
 ## Member
-- [오성혁]
+- [오성혁](https://github.com/seong0929/Platypus/wiki/seong0929-session)
 - [김다은]
 ## Reference
 - [Git]
