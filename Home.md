@@ -5,8 +5,9 @@ Welcome to the Platypus wiki!
 - [Dev Diary #1](https://github.com/seong0929/Platypus/wiki/Dev-Diary-%231)
 
 ## Document
-- [Character-Specific-Abilities](https://github.com/seong0929/Platypus/wiki/Character-Specific-Abilities)
+- [Character Specific Abilities](https://github.com/seong0929/Platypus/wiki/Character-Specific-Abilities)
 - [Player](https://github.com/seong0929/Platypus/wiki/Player)
+- [Scene Formation](https://github.com/seong0929/Platypus/wiki/Scene-Formation)
 
 ## Design
 - [Character Asset](https://github.com/seong0929/Platypus/wiki/Character-Asset)
