@@ -11,6 +11,7 @@ Welcome to the Platypus wiki!
 
 ## Design
 - [Character Asset](https://github.com/seong0929/Platypus/wiki/Character-Asset)
+- [UI Asset](https://github.com/seong0929/Platypus/wiki/UI-Asset)
 
 ## Member
 - [오성혁](https://github.com/seong0929/Platypus/wiki/seong0929-session)
