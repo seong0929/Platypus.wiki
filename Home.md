@@ -9,6 +9,7 @@ Welcome to the Platypus wiki!
 - [Player](https://github.com/seong0929/Platypus/wiki/Player)
 - [Scene Formation](https://github.com/seong0929/Platypus/wiki/Scene-Formation)
 - [Money Management System](https://github.com/seong0929/Platypus/wiki/Money-Management-System)
+- [Mode](https://github.com/seong0929/Platypus/wiki/Mode)
 
 ## Design
 - [Character Asset](https://github.com/seong0929/Platypus/wiki/Character-Asset)
