@@ -2,7 +2,7 @@ Welcome to the Platypus wiki!
 
 ***
 ## Dev Diary
-- [Dev Diary #1]
+- [Dev Diary #1](https://github.com/seong0929/Platypus/wiki/Dev-Diary-%231)
 
 ## Document
 - [Character-Specific-Abilities](https://github.com/seong0929/Platypus/wiki/Character-Specific-Abilities)
