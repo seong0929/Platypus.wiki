@@ -6,6 +6,7 @@ Welcome to the Platypus wiki!
 
 ## Document
 - [Character-Specific-Abilities](https://github.com/seong0929/Platypus/wiki/Character-Specific-Abilities)
+- [Player](https://github.com/seong0929/Platypus/wiki/Player)
 
 ## Design
 - [Character Asset](https://github.com/seong0929/Platypus/wiki/Character-Asset)
