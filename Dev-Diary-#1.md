@@ -1,5 +1,5 @@
 # Contents
-* 표기법
+* [표기법](https://docs.popekim.com/ko/coding-standards/csharp)
 * 유니티 버전 확인
 * 브랜치 및 커밋 전략
 * 기획 점검
@@ -14,4 +14,4 @@
 * [KimDa99](https://github.com/KimDa99)
 
 # Date
- 2023.3.1
+ 2023.3.2
