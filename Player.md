@@ -6,6 +6,9 @@
 ex) 성급함, 침착함, 
 - 반응 속도
 - 나이: 나이가 오를 수록 선수 능력치 랜덤 하향
+![image](https://user-images.githubusercontent.com/50050003/222095775-304f96a4-62b3-40bb-b586-2dfd4cb256a0.png)
+![image](https://user-images.githubusercontent.com/50050003/222096413-ede059f8-ba9e-4359-b627-027f8bcf4c0c.png)
+
 ![image](https://user-images.githubusercontent.com/50050003/222095504-6ed540f4-2dc0-462a-a896-eed7141166f8.png)
 
 ## 선수 획득 방법
