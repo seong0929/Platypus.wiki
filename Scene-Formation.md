@@ -18,7 +18,7 @@
 ## 통계 화면
 * ![image](https://user-images.githubusercontent.com/50050003/221887053-e243c856-4d03-410f-8cff-a9e6afed4867.png)
 * ![image](https://user-images.githubusercontent.com/50050003/221887076-b659b7ec-f548-463a-84c3-20e95761da5d.png)
-
+* [자세한 통계 화면](https://github.com/seong0929/Platypus/wiki/Statistics-Screen)
 
 ## 밴픽 화면
 * ![image](https://user-images.githubusercontent.com/50050003/221887172-95c089e5-8945-4498-9c60-9350b3c0e07a.png)
