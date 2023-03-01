@@ -10,6 +10,7 @@ ex) 성급함, 침착함,
 ![image](https://user-images.githubusercontent.com/50050003/222096413-ede059f8-ba9e-4359-b627-027f8bcf4c0c.png)
 ![image](https://user-images.githubusercontent.com/50050003/222096538-c94bd984-32a8-484d-b99a-4e0d8d20d531.png)
 ![image](https://user-images.githubusercontent.com/50050003/222096595-69333c78-0155-40d9-aa7d-da5248d4727e.png)
+![image](https://user-images.githubusercontent.com/50050003/222096678-fbf764f5-4412-4ad3-8f04-ea8c0142ba1c.png)
 ![image](https://user-images.githubusercontent.com/50050003/222095504-6ed540f4-2dc0-462a-a896-eed7141166f8.png)
 
 ## 선수 획득 방법
