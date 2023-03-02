@@ -24,3 +24,4 @@ Welcome to the Platypus wiki!
 - [Unity](https://github.com/seong0929/Platypus/wiki/Unity-Reference)
 - [Git](https://github.com/seong0929/Platypus/wiki/Git-Reference)
 - [Game](https://github.com/seong0929/Platypus/wiki/Game-Reference)
+- [Youtube](https://github.com/seong0929/Platypus/wiki/Youtube-Reference)
