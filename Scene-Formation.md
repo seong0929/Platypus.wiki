@@ -28,3 +28,9 @@
 ## 전투 화면
 * ![image](https://user-images.githubusercontent.com/50050003/221887267-113b3e91-cacd-473a-bf3d-0a4b0e1116b0.png)
 
+## 참고할 만한 게임 시스템
+* 세븐나이츠
+* 배틀그라운드 모바일
+* 하스스톤
+* 브롤스타즈
+* 클래시 로얄
