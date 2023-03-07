@@ -7,7 +7,8 @@
 - 캐릭터 아이디어
 
 # In Progress
-
+- 디자인 컨셉
+- [캐릭터 능력 및 컨셉 정리](https://github.com/seong0929/Platypus/wiki/Character-Specific-Abilities)
 
 # To Do
 - 김다은:  메인메뉴부터 인게임까지 가는 데 씬 예상도
