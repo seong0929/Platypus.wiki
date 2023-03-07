@@ -1,4 +1,5 @@
 # Contents
+- 디자인 컨셉
 - 개발과 그림이 동시에 이루어질 수 있도록 자세한 디자인 기획서
   - [upwork](https://www.upwork.com/)
   - [freelancer](https://www.freelancer.co.kr/)
