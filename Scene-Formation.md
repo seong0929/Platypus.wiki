@@ -1,5 +1,7 @@
 # 화면 구성
 * [화면 구성 예상도](https://docs.google.com/presentation/d/1iN1nLPNGC6dPj8Pu5-e1P0AR5Q1sTDujeAUZr7R-VEo/edit#slide=id.g2133d5e4f5a_0_62)
+* 가로 모바일(타겟팅)과 컴퓨터
+
 ## 메인 화면
 
 ## 선수 관리 화면
