@@ -3,6 +3,7 @@
   - [upwork](https://www.upwork.com/)
   - [freelancer](https://www.freelancer.co.kr/)
 - 개발을 위한 인게임 자세한 기획서
+- 캐릭터 아이디어
 
 # In Progress
 
