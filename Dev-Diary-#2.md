@@ -10,6 +10,7 @@
 - 게임 컨셉: 먼 과학이 발전된 판타지 시대 전쟁의 피해를 줄이기 위해 미니 전쟁 시뮬레이션을 돌린다.
 - 디자인 컨셉 후보: 동물 or 인간 or 기계동물
 - [캐릭터 능력 및 컨셉 정리](https://github.com/seong0929/Platypus/wiki/Character-Specific-Abilities)
+- AI의 방식: Behavior Tree
 
 # To Do
 - 김다은:  메인메뉴부터 인게임까지 가는 데 씬 예상도
