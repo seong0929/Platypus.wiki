@@ -13,7 +13,7 @@
 * [자세한 통계 화면](https://github.com/seong0929/Platypus/wiki/Statistics-Screen)
 
 ## 밴픽 화면
-* [자세한 밴픽 화면](https://github.com/seong0929/Platypus/wiki/Ban-Pick-Scene)
+* [자세한 밴픽 화면](https://github.com/seong0929/Platypus/issues/4)
 
 ## 전투 화면
 
