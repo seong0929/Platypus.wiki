@@ -10,9 +10,6 @@ Welcome to the Platypus wiki!
 - [Scene Formation](https://github.com/seong0929/Platypus/wiki/Scene-Formation)
 
 ## Design
-- [Character Asset](https://github.com/seong0929/Platypus/wiki/Character-Asset)
-- [UI Asset](https://github.com/seong0929/Platypus/wiki/UI-Asset)
-- [Map Asset](https://github.com/seong0929/Platypus/wiki/Map-Asset)
 
 ## Member
 - [오성혁](https://github.com/seong0929/Platypus/wiki/seong0929-session)
