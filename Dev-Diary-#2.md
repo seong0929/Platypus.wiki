@@ -9,7 +9,6 @@
 # In Progress
 - [게임 컨셉](https://github.com/seong0929/Platypus/issues/10)
 - [디자인 컨셉 후보](https://github.com/seong0929/Platypus/issues/2)
-- [캐릭터 능력 및 컨셉 정리](https://github.com/seong0929/Platypus/wiki/Character-Specific-Abilities)
 - AI의 방식: Behavior Tree
 
 # To Do
