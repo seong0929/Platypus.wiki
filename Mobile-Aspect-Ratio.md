@@ -36,4 +36,5 @@ public class CameraResolution : MonoBehaviour
 </code>
 </pre>
 ## 참고
-* [모바일 해상도 유튜브](https://www.youtube.com/watch?v=uQZFawccnNg&ab_channel=%EA%B3%A0%EB%9D%BC%EB%8B%88TV-%EA%B2%8C%EC%9E%84%EA%B0%9C%EB%B0%9C%EC%B1%84%EB%84%90)
+* [현재 해상도 비울](https://zetawiki.com/wiki/%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0_%ED%95%B4%EC%83%81%EB%8F%84,_%ED%99%94%EB%A9%B4%EB%B9%84%EC%9C%A8)
+* [유니티 모바일 해상도 유튜브](https://www.youtube.com/watch?v=uQZFawccnNg&ab_channel=%EA%B3%A0%EB%9D%BC%EB%8B%88TV-%EA%B2%8C%EC%9E%84%EA%B0%9C%EB%B0%9C%EC%B1%84%EB%84%90)
