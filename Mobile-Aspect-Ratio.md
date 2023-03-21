@@ -7,6 +7,7 @@
 * ProjectSetting에서 화면 회전 설정
 * ![image](https://user-images.githubusercontent.com/50050003/226515436-f5bc1076-5d7e-428a-9b0d-4206bd85ea2b.png)
 ## CameraResolution
+* 모든 씬 카메라에 적용
 <pre>
 <code>
 public class CameraResolution : MonoBehaviour
