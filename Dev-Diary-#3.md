@@ -9,7 +9,8 @@
 * 소환수는 idle, 일반 공격, 스킬 1개, 궁 1개만 가지고 있다. + 데스, 피격 모션
 
 # To Do
-* 오성혁: 씬연결, 모바일 환경 구축
+* 오성혁: 씬연결(https://github.com/seong0929/Platypus/wiki/Scene-Connection), [모바일 환경 구축](https://github.com/seong0929/Platypus/wiki/Mobile-Aspect-Ratio)
+* 김다은: 
 
 ***
 # Participants
