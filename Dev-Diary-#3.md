@@ -2,6 +2,7 @@
 * 운영 요소
 * 모바일 환경 구축
 * 소환수 사이즈에 대한 논의
+* main Branch protection rules 설정
 * 교수님께 질문할 사항
 
 # In Progress
