@@ -2,3 +2,4 @@
 * [Unity Templates 선정](https://github.com/seong0929/Platypus/wiki/Unity-Templates)
 * [Unity와 python 연동](https://github.com/seong0929/Platypus/wiki/Unity-and-Python-Integration)
 * [씬 연결 방법](https://github.com/seong0929/Platypus/wiki/Scene-Connection)
+* [모바일 화면 비율]()
