@@ -12,7 +12,7 @@
 
 # To Do
 * 오성혁: [씬연결](https://github.com/seong0929/Platypus/wiki/Scene-Connection), [모바일 환경 구축](https://github.com/seong0929/Platypus/wiki/Mobile-Aspect-Ratio)
-* 김다은: 
+* 김다은: 캐릭터0 스프라이트 제작, 팀 운영 인게임 요소 기획
 
 ***
 # Participants
