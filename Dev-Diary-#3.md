@@ -33,7 +33,7 @@ e.x.소환수 a (7개): 경기 시작시, 7개 지불, 소환수 b (3개): 경�
 * 오성혁: [씬연결](https://github.com/seong0929/Platypus/wiki/Scene-Connection), [모바일 환경 구축](https://github.com/seong0929/Platypus/wiki/Mobile-Aspect-Ratio)
 * 김다은: 캐릭터0 스프라이트 제작, 팀 운영 인게임 요소 기획
 
-# ToDo:
+# ToDo
 * 오성혁: 공통된 소환수의 클래스, 전투 AI 중 상대 거리 측정
 * 김다은: 운영 화면 구상 및 구현, 적절한 캔버스 사이즈 연구
 
