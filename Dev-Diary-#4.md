@@ -45,7 +45,6 @@ It will show these Component: Volumn, Screen size, Language - need system for th
 </code>
 </pre>
 
-
 # Done
 - 오성혁: 공통된 소환수의 클래스, 자동 이동, Summon Scriptable Object,Enum.cs, Constant.cs, GameManager.cs
 - 김다은: 스킬 및 자동전투 클래스 다이어그램
