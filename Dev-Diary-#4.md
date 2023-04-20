@@ -44,6 +44,8 @@ It will show these Component: Volumn, Screen size, Language - need system for th
    2. Playing game: will be same as "TFM'
 </code>
 </pre>
+- 질문 사항
+  - 교내 캡스톤 등록 휴학생이 있어도 괜찮은 가요?
 
 # Done
 - 오성혁: 공통된 소환수의 클래스, 자동 이동, Summon Scriptable Object,Enum.cs, Constant.cs, GameManager.cs
