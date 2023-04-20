@@ -46,6 +46,8 @@ It will show these Component: Volumn, Screen size, Language - need system for th
 </pre>
 - 질문 사항
   - 교내 캡스톤 등록 휴학생이 있어도 괜찮은 가요?
+     * 교내 캡스톤디자인 등록 링크: http://capstone.seoultech.ac.kr/
+     * 지원 가능 항목 관련 공지: https://capstone.seoultech.ac.kr/main/?gc=605XOAS&do=view&bwrite_id=43
 
 # Done
 - 오성혁: 공통된 소환수의 클래스, 자동 이동, Summon Scriptable Object,Enum.cs, Constant.cs, GameManager.cs
