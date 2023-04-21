@@ -18,6 +18,7 @@ Welcome to the Platypus wiki!
 - [김다은](https://github.com/seong0929/Platypus/wiki/KimDa99-session)
 
 ## Reference
+- [Google Slides](https://github.com/seong0929/Platypus/wiki/Google-Slides)
 - [Unity](https://github.com/seong0929/Platypus/wiki/Unity-Reference)
 - [Git](https://github.com/seong0929/Platypus/wiki/Git-Reference)
 - [Game](https://github.com/seong0929/Platypus/wiki/Game-Reference)
