@@ -6,5 +6,5 @@ Kimda99
       - Add Logs: 모든 move Scene에 로그 넣음
     - MainMenu Scene
       - Add Buttons: New Game, Exit 버튼 추가, Start 버튼 -> Continue 버튼으로
-    - Modify Canvas scale of every Scene: 16:9로 씬의 캔버스 비율/해상도 변화
+    - Modify Canvas scale of every Scene: 1600:900로 씬의 캔버스 비율/해상도 변화
     
