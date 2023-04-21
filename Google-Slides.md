@@ -1,0 +1,2 @@
+- [화면 구성](https://docs.google.com/presentation/d/1iN1nLPNGC6dPj8Pu5-e1P0AR5Q1sTDujeAUZr7R-VEo/edit)
+- [4/28 중간 발표]
