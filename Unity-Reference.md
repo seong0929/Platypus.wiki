@@ -1,2 +1,3 @@
 - 유니티 버전 2021.3.19f1
 - [유니티에서 지원하는 machine learning agents](https://unity.com/products/machine-learning-agents)
+- [How to create a simple behaviour tree in Unity/C# 블로그](https://medium.com/geekculture/how-to-create-a-simple-behaviour-tree-in-unity-c-3964c84c060e)
