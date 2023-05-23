@@ -16,6 +16,7 @@
 
 - 리펙토링 필요
   - MovementSpeed를 MoveSpeed로
+  - 프리팹의 AttackRange 필요 여부
 # Done
 
 
