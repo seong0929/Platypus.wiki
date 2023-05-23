@@ -1,2 +1,3 @@
 - [화면 구성](https://docs.google.com/presentation/d/1iN1nLPNGC6dPj8Pu5-e1P0AR5Q1sTDujeAUZr7R-VEo/edit)
 - [4/28 중간 발표](https://docs.google.com/presentation/d/1_bIe_klP15SPES007VDgcxPxSBIQTLEp94xiEzHSHSQ/edit#slide=id.p)
+- [5/26 기말 발표](https://docs.google.com/presentation/d/1FfPDU5pU7oYcZZn8FXiwUzXKY_9lSMku32kpcChrHws/edit#slide=id.p)
