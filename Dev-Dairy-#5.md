@@ -23,6 +23,7 @@
 # ToDo
 - SenorZorro 마무리
 - Scene Frame 마무리
+- Parallel Node (병렬 노드) 추가 여부 판단을 위한 공부
 
 ***
 # Participants
