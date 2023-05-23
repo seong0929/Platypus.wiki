@@ -13,6 +13,8 @@
    - 플레이어의 레벨: 레벨 당 사용할 수 있는 전략 폭을 결정해줌
    - 플레이어의 특성은 Enums에서 관린
 
+- 리펙토링 필요
+  - MovementSpeed를 MoveSpeed로
 # Done
 
 
