@@ -1,8 +1,0 @@
-* [깃 브랜치 전략 정리](https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-github-flow-git-flow-%F0%9F%93%88-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5 )
-* [깃 커밋 컨벤션](https://doublesprogramming.tistory.com/256) 
-* [깃 커밋 정리](https://www.conventionalcommits.org/en/v1.0.0/)
-* [깃 마크 다운](https://github.com/jinkyukim-me/markdown_ko)
-* [깃 라벨](https://hbase.tistory.com/211)
-* [깃 project](https://devlog-wjdrbs96.tistory.com/227) 
-* [깃 유니티 .gitignore](https://forum.unity.com/threads/github-doesnt-ignore-the-usersettings-folder-and-the-default-2021-dwlt-file.1217259/)
-* [소스트리 사용법](https://ux.stories.pe.kr/181)
