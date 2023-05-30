@@ -1,6 +1,9 @@
 # Contents
-* to do
-* 방학 진행 계획
+- to do
+- 방학 진행 계획
+- 이슈 정리
+- wiki 정리
+- project 진행 상황 검토
 
 # In Progress
 
@@ -8,7 +11,6 @@
 
 
 # ToDo
-
 
 ***
 # Participants
