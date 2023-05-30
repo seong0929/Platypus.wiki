@@ -7,6 +7,7 @@ Welcome to the Platypus wiki!
 - [Dev Diary #3](https://github.com/seong0929/Platypus/wiki/Dev-Diary-%233)
 - [Dev Diary #4](https://github.com/seong0929/Platypus/wiki/Dev-Diary-%234)
 - [Dev Diary #5](https://github.com/seong0929/Platypus/wiki/Dev-Dairy-%235)
+- [Dev Diary #6](https://github.com/seong0929/Platypus/wiki/Dev-Diary-%236)
 
 ## Document
 - [Character Specific Abilities](https://github.com/seong0929/Platypus/wiki/Character-Specific-Abilities)
