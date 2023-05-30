@@ -1,6 +1,7 @@
 # Contents
 * to do
 * 교수님께 질문할 사항
+* 발표 준비
 
 # In Progress
 - 소환수 관련
@@ -17,13 +18,14 @@
 - 리펙토링 필요
   - MovementSpeed를 MoveSpeed로
   - 프리팹의 AttackRange 필요 여부
+
 # Done
-
-
-# ToDo
 - SenorZorro 마무리
 - Scene Frame 마무리
+
+# ToDo
 - Parallel Node (병렬 노드) 추가 여부 판단을 위한 공부
+- 발표 준비
 
 ***
 # Participants
