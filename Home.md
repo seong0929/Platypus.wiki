@@ -12,6 +12,7 @@ Welcome to the Platypus wiki!
 ## Document
 - [Character Specific Abilities](https://github.com/seong0929/Platypus/wiki/Character-Specific-Abilities)
 - [Scene Formation](https://github.com/seong0929/Platypus/wiki/Scene-Formation)
+- [브랜치 커밋 전략](https://github.com/seong0929/Platypus/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
 
 ## Design
 
