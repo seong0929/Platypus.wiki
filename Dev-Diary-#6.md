@@ -6,11 +6,17 @@
 - project 진행 상황 검토
 
 # In Progress
+- 이슈 정리
+  - 스킬 스탯은 캐릭터 고유 스탯에서 get, set을 통해 Skill 클래스로 넘겨 편하게 사용할 수 있도록 수정
+  - 소환자의 능력치: 레벨,
+
+- 프로젝트 정리
 
 # Done
 
 
 # ToDo
+- close한 이슈를 위키 문서화
 
 ***
 # Participants
