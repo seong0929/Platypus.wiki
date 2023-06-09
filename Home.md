@@ -15,6 +15,7 @@ Welcome to the Platypus wiki!
 - [Scene Formation](https://github.com/seong0929/Platypus/wiki/Scene-Formation)
 - [브랜치 커밋 전략](https://github.com/seong0929/Platypus/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
 - [소환사 wiki](https://github.com/seong0929/Platypus/wiki/%EC%86%8C%ED%99%98%EC%82%AC-wiki)
+- [Behavior-tree](https://github.com/seong0929/Platypus/wiki/Behavior-tree)
 
 ## Member
 - [오성혁](https://github.com/seong0929/Platypus/wiki/seong0929-session)
