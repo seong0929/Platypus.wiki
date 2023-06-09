@@ -11,6 +11,7 @@ Welcome to the Platypus wiki!
 - [Dev Diary #7](https://github.com/seong0929/Platypus/wiki/Dev-Diary-%237)
 
 ## Document
+- [게임 컨셉](https://github.com/seong0929/Platypus/wiki/%EA%B2%8C%EC%9E%84-%EC%BB%A8%EC%85%89)
 - [Scene Formation](https://github.com/seong0929/Platypus/wiki/Scene-Formation)
 - [브랜치 커밋 전략](https://github.com/seong0929/Platypus/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
 - [소환사 wiki](https://github.com/seong0929/Platypus/wiki/%EC%86%8C%ED%99%98%EC%82%AC-wiki)
