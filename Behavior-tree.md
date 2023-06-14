@@ -1,4 +1,5 @@
 # 공통적인 트리
+![image](https://github.com/seong0929/Platypus/assets/50050003/685b5b31-28fa-4ae5-af8a-fe32b2072d32)
 
 ## 간단 설명
 - Tree: 트리 구조, 트리 실행(깊이 우선)
