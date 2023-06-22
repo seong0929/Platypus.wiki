@@ -7,9 +7,13 @@
 
 # In Progress
 
+
 # Done
+- 오성혁: 병렬 노드, CC기 판정
 
 # To Do
+- 오성혁: 
+- 김다은: 밴픽씬, 전투 구성
 
 ***
 # Participants
