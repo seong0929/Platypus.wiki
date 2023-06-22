@@ -6,7 +6,7 @@
 - 현재 개발 상황 확인하기
 
 # In Progress
-
+- [외주 요청 정리 디스커션](https://github.com/seong0929/Platypus/discussions/53)
 
 # Done
 - 오성혁: 병렬 노드, CC기 판정
