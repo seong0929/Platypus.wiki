@@ -1,5 +1,5 @@
 # Contents
-- 캐릭터 아이디어와 배
+- 캐릭터 아이디어 정리
 
 # In Progress
 
