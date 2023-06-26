@@ -3,3 +3,4 @@
 * [Unity와 python 연동](https://github.com/seong0929/Platypus/wiki/Unity-and-Python-Integration)
 * [씬 연결 방법](https://github.com/seong0929/Platypus/wiki/Scene-Connection)
 * [모바일 화면 비율](https://github.com/seong0929/Platypus/wiki/Mobile-Aspect-Ratio)
+* [OptionUI 프리팹 사용법](https://github.com/seong0929/Platypus/wiki/OptionUI-%EC%82%AC%EC%9A%A9%EB%B2%95)
