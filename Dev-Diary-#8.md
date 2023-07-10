@@ -7,6 +7,8 @@
 # In Progress
 
 # Done
+- 오성혁: 옵션 팝업
+- 김다은: 밴픽씬, 전투 구성
 
 # To Do
 
