@@ -6,6 +6,7 @@
 
 # In Progress
 - 캐릭터 정리 15종(최소 4탱커, 4딜러, 4서포터)
+- [외주 요청 사항 정리](https://github.com/seong0929/Platypus/discussions/53)
 
 # Done
 - 오성혁: 옵션 팝업
