@@ -2,6 +2,7 @@
 - [캐릭터 아이디어 정리](https://github.com/seong0929/Platypus/discussions/54)
 - ToDo 정리하기
 - 외주 맡길 사람 선정하기
+- 다음 회의
 
 # In Progress
 
