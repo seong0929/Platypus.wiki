@@ -20,4 +20,4 @@
 * [KimDa99](https://github.com/KimDa99)
 
 # Date
- 2023.07.20(목) 오후 9:00
+ 2023.07.20(목)
