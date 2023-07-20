@@ -4,13 +4,16 @@
 - 다음 회의
 
 # In Progress
-
+- 오성혁: 퉷스터 일반 공격 및 비헤버트리 개선
+- 김다은: UI 디자인 중
+- [외주 요청 정리](https://github.com/seong0929/Platypus/discussions/53) 배경
 
 # Done
 
 
 # To Do
-
+- 오성혁: A,B(Enums)로 팀 구별, 퉷스터
+- 김다은: 
 ***
 # Participants
 * [seong0929](https://github.com/seong0929)
