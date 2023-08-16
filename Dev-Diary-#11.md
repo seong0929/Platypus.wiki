@@ -4,6 +4,18 @@
 - 다음 회의
 - 캡스톤(김성곤 교수님)
 
+# InProgress
+**수강 신청 실패**
+
+김다은
+- 버튼 UI, 폰트 적용
+- 밴픽 진행중
+- 외주 안 맡김
+
+오성혁
+- CC기 구조 개선
+- SpitGlider 제작 중
+
 # To Do
 김다은
 - BanPick 마무리 (MatchManager, BanPickUI 등)
@@ -13,6 +25,8 @@
 오성혁
 - SpitGlider 완성
 - SenorZorro, SpitGlider 이슈 해결
+
+다음 회의 9월 5일(화) 오후 8시 온라인
 ***
 # Participants
 * [seong0929](https://github.com/seong0929)
