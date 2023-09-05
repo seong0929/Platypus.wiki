@@ -28,10 +28,10 @@
 
 # 논의
 - 졸작을 이어서 끝낼 수 있는가?
-  - 대치재: Poly Metro, BlockIt, AR, 리듬 게임
+  - 대치재: Poly Metro, BlockIt, AR, 리듬 게임, 새 프러젝트
 
 다음 회의 9월 5일(화) 오후 8시 온라인
-***
+
 # Participants
 * [seong0929](https://github.com/seong0929)
 * [KimDa99](https://github.com/KimDa99)
