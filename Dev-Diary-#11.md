@@ -26,6 +26,10 @@
 - SpitGlider 완성
 - SenorZorro, SpitGlider 이슈 해결
 
+# 논의
+- 졸작을 이어서 끝낼 수 있는가?
+  - 대치재: Poly Metro, BlockIt, AR, 리듬 게임
+
 다음 회의 9월 5일(화) 오후 8시 온라인
 ***
 # Participants
