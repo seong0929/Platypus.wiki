@@ -2,3 +2,5 @@
 - [4/28 중간 발표](https://docs.google.com/presentation/d/1_bIe_klP15SPES007VDgcxPxSBIQTLEp94xiEzHSHSQ/edit#slide=id.p)
 - [5/26 기말 발표](https://docs.google.com/presentation/d/1FfPDU5pU7oYcZZn8FXiwUzXKY_9lSMku32kpcChrHws/edit#slide=id.p)
 - [miro](https://miro.com/app/board/uXjVMYcfjd0=/)
+- [9/22 발표](https://docs.google.com/presentation/d/1z4XYvm7mnZOXWlQwVOF5dPaPYMM4sNBv4yDEo9t7EH4/edit#slide=id.p)
+- [10/6 발표]()
