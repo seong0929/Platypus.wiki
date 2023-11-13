@@ -16,7 +16,7 @@ Welcome to the Platypus wiki!
 - [Dev Diary #12](https://github.com/seong0929/Platypus/wiki/Dev-Diary-%2312)
 - [Dev Diary #13](https://github.com/seong0929/Platypus/wiki/Dev-Dairy-%2313)
 - [Dev Diary #14](https://github.com/seong0929/Platypus/wiki/Dev-Dairy-%2314)
-
+- [Dev Diary #15](https://github.com/seong0929/Platypus/wiki/Dev-Diary-%2315)
 
 ## Document
 - [게임 컨셉](https://github.com/seong0929/Platypus/wiki/%EA%B2%8C%EC%9E%84-%EC%BB%A8%EC%85%89)
