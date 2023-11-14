@@ -4,3 +4,4 @@
 - [miro](https://miro.com/app/board/uXjVMYcfjd0=/)
 - [9/22 발표](https://docs.google.com/presentation/d/1z4XYvm7mnZOXWlQwVOF5dPaPYMM4sNBv4yDEo9t7EH4/edit#slide=id.p)
 - [10/6 발표](https://docs.google.com/presentation/d/1tcyBsplfeQhixR0rP1RZ64AxQ1gJTgZf6zdp460kWR0/edit#slide=id.p)
+- [11/17 발표](https://docs.google.com/presentation/d/1SiMoi2iZkHiuG6-VISEVnSRbdGlNZpnatRvkGFiRoLo/edit#slide=id.p)
