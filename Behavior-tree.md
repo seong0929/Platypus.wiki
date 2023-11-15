@@ -14,37 +14,15 @@ BT가 Running하는 노드가 있다면 해당 노드를 반복한다.
 Sequence, Selector변화
 lastRunningNodeIndex를 사용하여 Running Index 세팅
 
-Task Node의 변화
-Running: 진행중, Success: 완료, Failure: 실패(interrupt됨)
-Skill의 Execute나 return하는 bool값에 따라 Running or Success
-+ 현재 Task의 종류
-Do: 언제든 실행되고, 멈추는 노드 (ex: Idle, Move)
-Success만 반환
+## Task Node의 변화
+- Running: 진행중, Success: 완료, Failure: 실패(interrupt됨)
+- Skill의 Execute나 return하는 bool값에 따라 Running or Success
 
-    
-Task: 동장이 한번 실행되면 동작이 끝날때까지 계속 실행되는 노드 (ex: skill, Ult, Attack)
-Running: 진행중, Success: 완료, Failure: 실패(interrupt됨)
-오직 Duty에 의해서만 interrupt된다.
-Summon의 CheckCriricalEvent를 통해 확인
-
-   
-Duty: Task가 있더라도 무조건 돌입해야하는 노드 (ex:Die, CC)
-Running: 진행중, Success: 완료, Failure: 실패
-우선 순위가 높은 다른 Duty에 의해서 interrupted될 수 있다. 그렇기 때문에 Duty는 명시적으로 Failure를 리턴하는 경우를 써야한다.
-ex: CC 상태에서 죽는 경우
-// 죽었을 시, interrupt
-  if(_summon.IsDead())
-  {
-      return ENodeState.Failure;
-  }
-
----
-Get Set Clear Data
-루트 노드에만 저장, 불러오기가 되도록
-FindRootNode: Root반환하는 method
-
----
-해야할 것
-SpitGlider: Task Execute 적용하기
-SenorZorro: Footwork 동작 넣기
-현재 Task이름 =>Do,Task,Duty
+### 노드 네이밍
+- Do: 언제든 실행되고, 멈추는 노드 (ex: Idle, Move)로 Success만 반환한다.
+- Task: 동작이 한번 실행되면 동작이 끝날 때까지 계속 실행되는 노드 (ex: skill, Ult, Attack)로 Running: 진행중, Success: 완료, Failure: 실패(interrupt됨) 반환한다.
+   - 오직 Duty에 의해서만 interrupt된다. ex) Summon의 CheckCriricalEvent를 통해 확인
+- Duty: Task가 있더라도 무조건 돌입해야하는 노드 (ex:Die, CC)로 Running: 진행중, Success: 완료, Failure: 실패 반환한다.
+   - 우선 순위가 높은 다른 Duty에 의해서 interrupted될 수 있다. 그렇기 때문에 Duty는 명시적으로 Failure를 리턴하는 경우를 써야한다. ex: CC 상태에서 죽는 경우
+- Get Set Clear Data는 루트 노드에만 저장 및 불러오기가 되도록
+  - FindRootNode(): Root반환하는 method
