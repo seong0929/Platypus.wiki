@@ -19,6 +19,7 @@ lastRunningNodeIndex를 사용하여 Running Index 세팅
 - Skill의 Execute나 return하는 bool값에 따라 Running or Success
 
 ### 노드 네이밍
+- Check: 행동 노드(Task, Do, Duty)에 들어가기 전 조건 확인 노드
 - Do: 언제든 실행되고, 멈추는 노드 (ex: Idle, Move)로 Success만 반환한다.
 - Task: 동작이 한번 실행되면 동작이 끝날 때까지 계속 실행되는 노드 (ex: skill, Ult, Attack)로 Running: 진행중, Success: 완료, Failure: 실패(interrupt됨) 반환한다.
    - 오직 Duty에 의해서만 interrupt된다. ex) Summon의 CheckCriricalEvent를 통해 확인
